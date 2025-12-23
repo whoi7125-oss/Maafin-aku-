@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Prayog, Maafin Cayan 🩷</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(135deg, #ff9acb, #ffd1e8);
+      text-align: center;
+      padding: 50px;
+      overflow: hidden;
+    }
+    h1 {
+      color: #c9186a;
+      font-size: 36px;
+    }
+    p {
+      font-size: 20px;
+      color: #6a1a3c;
+    }
+    button {
+      padding: 14px 24px;
+      margin: 15px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .yes {
+      background-color: #ff4d94;
+      color: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .yes:hover {
+      transform: scale(1.1);
+    }
+    .no {
+      background-color: #ffb3d9;
+      color: #8b004f;
+    }
+  </style>
+</head>
+<body>
+  <h1>Prayog, Maafin Cayan Ya 🥺🩷</h1>
+  <p>
+    Cayan beneran minta maaf ke Prayog.<br>
+    Kalau ada kata atau sikap Cayan yang bikin Prayog sedih,
+    itu bukan niat Cayan sama sekali 😔
+  </p><button class="yes" onclick="popupMaaf()">Iya, Prayog maafin Cayan 💕</button> <button class="no" onclick="popupNo()">Belum 😠</button>
+
+  <script>
+    function popupMaaf() {
+      alert("Makasih ya Prayog udah maafin Cayan 🩷");
+      alert("Cayan janji bakal lebih jaga sikap 🥺");
+      alert("Prayog baik banget 😭💕");
+      alert("Cayan sayang Prayog 🩷🩷🩷");
+    }
+
+    function popupNo() {
+      alert("Eh Prayog jangan gitu 😢");
+      alert("Cayan sadar kok salah 😔");
+      let yakin = confirm("Prayog yakin belum mau maafin Cayan?");
+      if (!yakin) {
+        alert("Hehe berarti Prayog masih peduli 😆🩷");
+      } else {
+        alert("Gapapa, Cayan bakal nunggu sampai Prayog siap 🥺");
+      }
+    }
+  </script></body>
+</html>
